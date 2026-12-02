@@ -1,0 +1,5 @@
+results*
+paper
+__pycache__
+*.ipynb
+*.png

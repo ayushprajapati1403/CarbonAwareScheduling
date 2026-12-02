@@ -1,0 +1,7 @@
+2026-12-02 03:11:14 Start sensitivity. QUICK=False workers=17
+2026-12-02 03:30:54 ci_spread: 600 runs done in 1177 s
+2026-12-02 03:37:45 weight: 200 runs done in 404 s
+2026-12-02 03:44:43 population: 200 runs done in 418 s
+2026-12-02 03:51:04 vm_order: 200 runs done in 381 s
+2026-12-02 03:51:23 Analysis done. Files in /work/results_sensitivity
+2026-12-02 03:51:24 ALL DONE

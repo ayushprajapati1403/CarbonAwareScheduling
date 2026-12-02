@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results_quick/
+results_sensitivity_quick/
+*.log

@@ -1,0 +1,23 @@
+2026-11-21 15:36:03 Start. QUICK=False workers=17 seeds=30 MAX_FE=10000
+2026-11-21 15:36:53 carbon_dc5_100: 150 runs done in 50 s
+2026-11-21 15:38:14 carbon_dc5_500: 150 runs done in 81 s
+2026-11-21 15:40:24 carbon_dc5_1000: 150 runs done in 130 s
+2026-11-21 15:43:40 carbon_dc5_2000: 150 runs done in 196 s
+2026-11-21 15:51:10 carbon_dc5_5000: 150 runs done in 449 s
+2026-11-21 15:52:06 carbon_dc10_100: 150 runs done in 56 s
+2026-11-21 15:53:29 carbon_dc10_500: 150 runs done in 83 s
+2026-11-21 15:55:34 carbon_dc10_1000: 150 runs done in 125 s
+2026-11-21 15:58:32 carbon_dc10_2000: 150 runs done in 178 s
+2026-11-21 16:05:08 carbon_dc10_5000: 150 runs done in 396 s
+2026-11-21 16:06:08 energy_dc5_100: 150 runs done in 60 s
+2026-11-21 16:07:21 energy_dc5_500: 150 runs done in 73 s
+2026-11-21 16:09:16 energy_dc5_1000: 150 runs done in 115 s
+2026-11-21 16:12:17 energy_dc5_2000: 150 runs done in 181 s
+2026-11-21 16:19:07 energy_dc5_5000: 150 runs done in 410 s
+2026-11-21 16:20:14 energy_dc10_100: 150 runs done in 67 s
+2026-11-21 16:21:32 energy_dc10_500: 150 runs done in 79 s
+2026-11-21 16:23:27 energy_dc10_1000: 150 runs done in 114 s
+2026-11-21 16:26:56 energy_dc10_2000: 150 runs done in 209 s
+2026-11-21 16:33:55 energy_dc10_5000: 150 runs done in 419 s
+2026-11-21 16:34:10 Analysis done. Files in /work/results
+2026-11-21 16:34:10 ALL DONE
